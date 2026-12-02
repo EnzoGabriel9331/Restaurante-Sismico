@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cadastro de pedidos</h1>
+    </header>
+    <nav>
+        <a href="index.html">Voltar para o cardápio</a>
+    </nav>
+    <main>
+        <section>
+            <h3>Cadastro de pedidos</h3><br>
+            <form action="#" method="POST">
+                <label for="nome">Nome Prato:</label><br>
+                <input type="text" id="nome" name="nome" required><br><br>
+
+                <label for="pedido">Descrição do Prato:</label><br>
+                <input type="text" id="pedido" name="pedido" required><br><br>
+
+                <label for="preco">Preço do Prato:</label><br>
+                <input type="number" id="preco" name="preco" step="0.01" required><br><br>
+
+                <label for="categoria">Categoria do Prato:</label><br>
+                <select id="categoria" name="categoria" required>
+                    <option value="">Selecione uma categoria</option>
+                    <option value="prato_principal">Prato Principal</option>
+                    <option value="bebida">Bebida</option>
+                    <option value="sobremesa">Sobremesa</option>
+                </select><br><br>
+
+                <input type="file" accept="image/*"><br><br>
+
+                <input type="submit" value="Enviar Pedido">
+            </form>
+        </section>
+</body>
+</html>
